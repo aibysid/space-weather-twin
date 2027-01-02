@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2027-01-02T11:26:52.636Z",
+  "feeds": {
+    "wind": {
+      "retrievedAtUtc": "2027-01-02T11:26:52.762Z",
+      "sha256": "65752890d0a4afb9087c70dc4312ed067ca2c9af77d442835a584af77cafae99",
+      "status": "updated"
+    },
+    "mag": {
+      "retrievedAtUtc": "2027-01-02T11:26:52.946Z",
+      "sha256": "eeec1c13949382e0f4b2a14eeed50f5023e55ef9278b157b281e3b89bd990e80",
+      "status": "updated"
+    },
+    "scales": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.077Z",
+      "sha256": "ba916e37d2bcbc70928127774e04feb7f1a850ebb0e81323d236d076e737b868",
+      "status": "updated"
+    },
+    "kp": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.083Z",
+      "sha256": "68e5f474be0f9952556e81d9a6814287133b82d168ac59cdce03c6f8ed188aae",
+      "status": "updated"
+    },
+    "forecast": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.088Z",
+      "sha256": "c3aeba3eb59740fb2aea78c4c089f9da284b5c735e25d9dae4c051a3da4d8816",
+      "status": "updated"
+    },
+    "xray": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.099Z",
+      "sha256": "e1e7827f60e761a7b34dfc6f8a359ec54c7248029f2d1d27baf400af46eb92ea",
+      "status": "updated"
+    },
+    "proton": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.122Z",
+      "sha256": "b33d84c032b4f77b37144ab2ebf23e0bc941a7eba13ade908bdab629fcbbe2b7",
+      "status": "updated"
+    },
+    "aurora": {
+      "retrievedAtUtc": "2027-01-02T11:26:53.148Z",
+      "sha256": "2cdb5dc8b5acb12ca021a447c81e5c9e611176088ce47b881774a16d2be6c88f",
+      "status": "updated"
+    }
+  }
+}
